@@ -22,6 +22,7 @@ function App() {
         </div>
       </nav>
 
+      
       {/* Hero Section */}
       <section className="hero-section" id="home">
         <p className="intro">HELLO, I'M PRAKASHINI</p>
@@ -43,12 +44,21 @@ function App() {
           <a href="#contact" className="secondary-btn">
             Contact Me
           </a>
+
+          <a
+            href="/Prakashini_Resume.pdf"
+            download="Prakashini_Resume.pdf"
+            className="secondary-btn"
+          >
+            Download Resume
+          </a>
         </div>
 
         <p className="location">
           Based in Tamil Nadu, India
         </p>
       </section>
+
 
       {/* About Section */}
       <section className="about-section" id="about">
