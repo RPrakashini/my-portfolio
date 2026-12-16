@@ -32,10 +32,7 @@ function App() {
         </h1>
 
         <p className="hero-description">
-          I work with cloud technologies and DevOps tools
-          to build, deploy, and manage reliable applications.
-          I'm continuously learning and improving my
-          technical skills.
+          AWS Cloud and DevOps professional with knowledge of cloud infrastructure, application deployment, Linux administration, containerization and CI/CD automation. Passionate about building reliable cloud environments and strengthening practical engineering skills.
         </p>
 
         <div className="hero-buttons">
@@ -60,18 +57,7 @@ function App() {
         <h2>About Me</h2>
 
         <p className="about-description">
-          I am an IT graduate with professional experience
-          in IT operations and hands-on exposure to AWS
-          cloud infrastructure and DevOps practices.
-
-          I am interested in cloud computing, infrastructure
-          automation, CI/CD pipelines and deployment
-          workflows. I enjoy learning new technologies
-          and applying them through practical projects.
-
-          My goal is to grow as a Cloud and DevOps Engineer
-          and contribute to building reliable and scalable
-          cloud environments.
+          I am an AWS Cloud and DevOps professional with experience in IT operations and practical exposure to AWS cloud services and DevOps practices. My technical knowledge includes cloud infrastructure, Linux administration, Docker, CI/CD automation and monitoring. Through professional experience, internships and hands-on projects, I have developed an understanding of cloud deployment and infrastructure management. I am continuously strengthening my skills to contribute to real-world Cloud and DevOps engineering projects.
         </p>
 
         <div className="about-details">
@@ -92,65 +78,71 @@ function App() {
         </div>
       </section>
 
-      {/* Technical Skills Section */}
-      <section className="skills-section" id="skills">
-        <p className="section-label">MY TECHNICAL EXPERTISE</p>
+{/* Technical Skills Section */}
+<section className="skills-section" id="skills">
+  <p className="section-label">MY TECHNICAL EXPERTISE</p>
 
-        <h2>Technical Skills</h2>
+  <h2>Technical Skills</h2>
 
-        <p className="skills-description">
-          Technologies and tools I work with and continue
-          to develop my skills in.
-        </p>
+  <p className="skills-description">
+    Technical knowledge and hands-on exposure to cloud platforms,
+    DevOps tools, infrastructure automation and deployment technologies.
+  </p>
 
-        <h3 className="skill-group-title">Core Skills</h3>
+  <h3 className="skill-group-title">Core Skills</h3>
 
-        <div className="skills-grid">
-          <div className="skill-card">
-            <h3>☁ Cloud Computing</h3>
-            <p>AWS, EC2, S3, VPC, IAM, RDS, Lambda, CloudWatch</p>
-          </div>
+  <div className="skills-grid">
+    <div className="skill-card">
+      <h3>☁ Cloud Computing</h3>
+      <p>AWS, EC2, S3, VPC, IAM, ECR, RDS, Lambda, CloudWatch</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>⚙ DevOps & CI/CD</h3>
-            <p>Git, GitHub, Jenkins, CI/CD Pipelines</p>
-          </div>
+    <div className="skill-card">
+      <h3>⚙ DevOps & CI/CD</h3>
+      <p>Jenkins, Git, GitHub, GitHub Webhooks, CI/CD Pipelines</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>📦 Containers</h3>
-            <p>Docker, Docker Compose, Kubernetes</p>
-          </div>
+    <div className="skill-card">
+      <h3>📦 Containers & Orchestration</h3>
+      <p>Docker, Docker Compose, Kubernetes, Helm</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>🏗 Infrastructure as Code</h3>
-            <p>Terraform, Ansible</p>
-          </div>
+    <div className="skill-card">
+      <h3>🏗 Infrastructure Automation</h3>
+      <p>Terraform, Ansible, Infrastructure as Code (IaC)</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>📊 Monitoring</h3>
-            <p>Prometheus, Grafana, CloudWatch</p>
-          </div>
+    <div className="skill-card">
+      <h3>📊 Monitoring & Observability</h3>
+      <p>Prometheus, Grafana, AWS CloudWatch</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>💻 Operating Systems & Scripting</h3>
-            <p>Linux, Bash, Python</p>
-          </div>
-        </div>
+    <div className="skill-card">
+      <h3>💻 Operating Systems & Scripting</h3>
+      <p>Linux, Ubuntu, Bash, Python</p>
+    </div>
+  </div>
 
-        <h3 className="skill-group-title">Supporting Skills</h3>
+  <h3 className="skill-group-title">Supporting Skills</h3>
 
-        <div className="skills-grid">
-          <div className="skill-card">
-            <h3>Programming & Databases</h3>
-            <p>Python, MySQL, SQL</p>
-          </div>
+  <div className="skills-grid">
+    <div className="skill-card">
+      <h3>Programming & Databases</h3>
+      <p>Java, Python, MySQL, SQL</p>
+    </div>
 
-          <div className="skill-card">
-            <h3>Application Technologies</h3>
-            <p>Node.js, React, Express.js</p>
-          </div>
-        </div>
-      </section>
+    <div className="skill-card">
+      <h3>Application Technologies</h3>
+      <p>Node.js, React, Express.js</p>
+    </div>
+
+    <div className="skill-card">
+      <h3>Other Tools</h3>
+      <p>Microsoft Excel, GitHub</p>
+    </div>
+  </div>
+</section>
+
 
       {/* Experience Section */}
       <section id="experience" className="experience-section">
@@ -164,56 +156,27 @@ function App() {
 
         <div className="experience-container">
 
-          {/* Stackly */}
-          <div className="experience-card">
-            <div className="experience-dot"></div>
-
-            <div className="experience-content">
-              <span className="experience-date">
-                January 2026 – Present
-              </span>
-
-              <h3>Cloud Engineer</h3>
-              <h4>Stackly</h4>
-
-              <p>
-                Working with AWS cloud services and DevOps tools
-                in practical project environments. Gaining hands-on
-                exposure to cloud infrastructure, monitoring,
-                containerization and CI/CD workflows.
-              </p>
-
-              <div className="experience-tags">
-                <span>AWS</span>
-                <span>Linux</span>
-                <span>Docker</span>
-                <span>Jenkins</span>
-                <span>CloudWatch</span>
-              </div>
-            </div>
-          </div>
-
           {/* Coda Technology */}
           <div className="experience-card">
             <div className="experience-dot"></div>
 
             <div className="experience-content">
               <span className="experience-date">
-                July 2024 – February 2025
+                June 2024 – February 2025
               </span>
 
               <h3>Graduate Engineer</h3>
               <h4>Coda Technology</h4>
 
               <p>
-                Worked with ERP tools and Microsoft Excel,
-                supporting business operations and client-related
-                tasks for Saint-Gobain and JIGPC.
+                Supported cloud-related project operations and application
+                workflows for Saint-Gobain and JIGPC. Managed project data,
+                tracking and operational reports using Microsoft Excel.
               </p>
 
               <div className="experience-tags">
                 <span>ERP Tools</span>
-                <span>MS Excel</span>
+                <span>Microsoft Excel</span>
                 <span>IT Operations</span>
               </div>
             </div>
@@ -241,68 +204,66 @@ function App() {
 
             <div className="experience-content">
               <span className="experience-date">
-                March 2025 – May 2025
+                March 2025 – August 2025
               </span>
 
               <h3>DevOps Engineer Intern</h3>
               <h4>ABS HRMS</h4>
 
               <p>
-                Gained practical exposure to AWS cloud services
-                and containerization. Explored application
-                deployment workflows using EC2, S3, Lambda
-                and Docker.
+                Gained practical exposure to AWS cloud services,
+                Docker, cloud infrastructure and application
+                deployment workflows.
               </p>
 
               <div className="experience-tags">
                 <span>AWS EC2</span>
-                <span>S3</span>
+                <span>Amazon S3</span>
                 <span>Lambda</span>
                 <span>Docker</span>
               </div>
             </div>
           </div>
 
-          {/* Inmakes */}
+          {/* Inmakes Infotech */}
           <div className="experience-card">
             <div className="experience-dot"></div>
 
             <div className="experience-content">
               <span className="experience-date">
-                October 2023 – January 2024
+                February 2024 – May 2024
               </span>
 
-              <h3>Full Stack Developer Intern</h3>
-              <h4>Inmakes Infotech Pvt. Ltd.</h4>
+              <h3>Java Full Stack Developer Intern</h3>
+              <h4>Inmakes Infotech</h4>
 
               <p>
-                Gained introductory experience in full-stack
-                development and learned about building
-                application components.
+                Gained introductory experience in Java full-stack
+                development and application development concepts.
               </p>
 
               <div className="experience-tags">
+                <span>Java</span>
                 <span>Full Stack Development</span>
               </div>
             </div>
           </div>
 
-          {/* Mallikarjuna */}
+          {/* Mallikarjuna Infosys */}
           <div className="experience-card">
             <div className="experience-dot"></div>
 
             <div className="experience-content">
               <span className="experience-date">
-                February 2024 – April 2024
+                August 2023 – October 2023
               </span>
 
-              <h3>Python Intern</h3>
+              <h3>Python Developer Intern</h3>
               <h4>Mallikarjuna Infosys</h4>
 
               <p>
-                Gained foundational knowledge of Python
-                programming through internship activities
-                and practical learning.
+                Developed foundational Python programming knowledge
+                through internship activities and practical learning.
               </p>
 
               <div className="experience-tags">
@@ -314,14 +275,122 @@ function App() {
         </div>
       </section>
 
-      {/* Education Section */}
+      {/* Projects Section */}
+      <section id="projects" className="projects-section">
+        <p className="section-label">MY PRACTICAL WORK</p>
+
+        <h2>Projects</h2>
+
+        <p className="projects-intro">
+          Hands-on projects focused on cloud infrastructure,
+          DevOps automation, containerization and deployment.
+        </p>
+
+        <div className="projects-container">
+
+          {/* CloudOps HR Suite */}
+          <div className="project-card">
+            <span className="project-status">Completed</span>
+            <h3>CloudOps HR Suite</h3>
+            <p>
+              Built a containerized HR application environment
+              using Docker and Docker Compose, with Jenkins-based
+              CI/CD automation and GitHub Webhook integration.
+            </p>
+            <div className="project-tags">
+              <span>Docker</span>
+              <span>Docker Compose</span>
+              <span>Jenkins</span>
+              <span>GitHub</span>
+              <span>CI/CD</span>
+            </div>
+          </div>
+
+          {/* CloudSentra */}
+          <div className="project-card">
+            <span className="project-status">In Progress</span>
+            <h3>CloudSentra – AWS Cloud Infrastructure</h3>
+            <p>
+              Developing a cloud infrastructure project using
+              AWS services, focusing on networking, compute,
+              storage, security and monitoring.
+            </p>
+            <div className="project-tags">
+              <span>AWS</span>
+              <span>EC2</span>
+              <span>VPC</span>
+              <span>S3</span>
+              <span>IAM</span>
+              <span>CloudWatch</span>
+            </div>
+          </div>
+
+          {/* PRShop */}
+          <div className="project-card">
+            <span className="project-status">Learning Project</span>
+            <h3>PRShop – E-commerce Application</h3>
+            <p>
+              Explored an e-commerce application setup involving
+              application components, database connectivity and
+              cloud deployment concepts.
+            </p>
+            <div className="project-tags">
+              <span>AWS</span>
+              <span>MySQL</span>
+              <span>Cloud Deployment</span>
+            </div>
+          </div>
+
+          {/* Microservices CI/CD */}
+          <div className="project-card">
+            <span className="project-status">In Progress</span>
+            <h3>Microservices CI/CD Pipeline</h3>
+            <p>
+              Working on a microservices deployment workflow
+              involving User, Product and Order services,
+              containerization and CI/CD automation.
+            </p>
+            <div className="project-tags">
+              <span>Docker</span>
+              <span>Jenkins</span>
+              <span>Terraform</span>
+              <span>AWS ECR</span>
+              <span>Monitoring</span>
+            </div>
+          </div>
+
+          {/* Linux Git Docker Practice */}
+          <div className="project-card">
+            <span className="project-status">Practical Exercises</span>
+            <h3>Linux, Git & Docker Practice</h3>
+            <p>
+              Completed practical exercises covering Linux
+              administration, file permissions, Git version
+              control workflows and Docker image and container
+              management.
+            </p>
+            <div className="project-tags">
+              <span>Linux</span>
+              <span>Bash</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Docker</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      
+      {/* Education & Certifications Section */}
       <section id="education" className="education-section">
         <p className="section-label">MY ACADEMIC BACKGROUND</p>
 
         <h2>Education & Certifications</h2>
 
         <p className="education-intro">
-          My academic qualifications and continuous technical learning.
+          My academic qualifications and professional
+          certifications in technology.
         </p>
 
         <div className="education-grid">
@@ -345,24 +414,52 @@ function App() {
             </div>
           </div>
 
-          {/* Certifications */}
+          {/* Azure Cloud Computing */}
           <div className="education-card">
-            <span className="education-icon">📜</span>
+            <span className="education-icon">☁</span>
 
-            <span className="education-type">TECHNICAL LEARNING</span>
+            <span className="education-type">CERTIFICATION</span>
 
-            <h3>Cloud & DevOps Courses</h3>
+            <h3>Cloud Computing</h3>
 
-            <h4>May 2025 – December 2025</h4>
+            <h4>Teachnook</h4>
 
             <p>
-              Completed four courses focused on cloud computing
-              and DevOps technologies.
+              Learning and understanding cloud computing
+              concepts and technologies.
             </p>
+          </div>
 
-            <div className="education-highlight">
-              4 Courses Completed
-            </div>
+          {/* Cisco Networking */}
+          <div className="education-card">
+            <span className="education-icon">🌐</span>
+
+            <span className="education-type">CERTIFICATION</span>
+
+            <h3>CCNAv7: Introduction to Networks</h3>
+
+            <h4>Cisco Networking Academy</h4>
+
+            <p>
+              Networking fundamentals, IP addressing
+              and network communication concepts.
+            </p>
+          </div>
+
+          {/* Python Programming */}
+          <div className="education-card">
+            <span className="education-icon">💻</span>
+
+            <span className="education-type">CERTIFICATION</span>
+
+            <h3>Advanced Diploma in Python Programming</h3>
+
+            <h4>CSC Computer Education</h4>
+
+            <p>
+              Python programming concepts and
+              application development fundamentals.
+            </p>
           </div>
 
         </div>
